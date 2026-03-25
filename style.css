@@ -1,0 +1,55 @@
+@import url('https://fonts.googleapis.com/css2?family=Zalando+Sans:ital,wght@0,200..900;1,200..900&display=swap');
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+     font-family: "Zalando Sans", sans-serif;
+}
+.container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    padding: 60px;
+    text-align: center;
+}
+h1{
+    color:  #F65C20;
+}
+form{
+    width: 100%;
+    border: 1px solid gray;
+    padding: 20px;
+    margin: 20px;
+    border-radius: 20px;
+}
+textarea{
+    width: 100%;
+    border-radius: 10px;
+    text-align: center;
+    padding: 10px;
+    margin: 20px 0px;
+    font-size: 20px;
+}
+button{
+    background-color: #F65C20;
+    padding: 10px 10px;
+    border-radius: 10px;
+    cursor: pointer;
+    width: 100%;
+    font-size: 20px;
+}
+button:hover{
+    background-color: #d15625;
+}
+.card{
+    
+    background-color: white;
+   width:100%;
+    padding: 20px;
+    text-align: left;
+    border-radius: 20px;
+    border: 1px solid gray;
+}
